@@ -7,6 +7,9 @@ export default defineConfig(() => ({
   server: {
     host: "0.0.0.0",
     port: 5173,
+    allowedHosts: [
+  'shivam-traders-frontend.192.168.0.163.nip.io'
+],
     proxy: {
       "/api": {
        target:"http://192.168.1.65:3021", // your backend IP and port
